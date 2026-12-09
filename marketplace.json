@@ -445,7 +445,7 @@
     {
       "id": "hugging-face",
       "name": "Hugging Face",
-      "category": "AI",
+      "category": "AI tools",
       "featured": true,
       "tagline": "Models, datasets, Spaces, and Hub search.",
       "description": "Hugging Face's hosted MCP server. Search models and datasets, inspect Hub metadata, and work with Spaces and inference providers from an agent.",
@@ -884,7 +884,7 @@
     {
       "id": "memory",
       "name": "Memory",
-      "category": "AI",
+      "category": "AI tools",
       "tagline": "A small knowledge graph the agent keeps.",
       "description": "The official memory MCP server. Store entities, relations, and observations in a local knowledge graph so an agent can keep durable context across tasks.",
       "transport": "stdio",
@@ -903,7 +903,7 @@
     {
       "id": "sequential-thinking",
       "name": "Sequential Thinking",
-      "category": "AI",
+      "category": "AI tools",
       "tagline": "Step through a hard problem in order.",
       "description": "The official sequential thinking MCP server. Gives the model a structured scratchpad for branching, revising, and verifying a chain of reasoning.",
       "transport": "stdio",
@@ -1135,7 +1135,7 @@
     {
       "id": "elevenlabs",
       "name": "ElevenLabs",
-      "category": "AI",
+      "category": "AI tools",
       "tagline": "Speech, voices, and audio generation.",
       "description": "ElevenLabs' MCP server. Generate speech, list voices, and work with audio assets from an agent. Requires an ElevenLabs API key.",
       "transport": "stdio",
