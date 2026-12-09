@@ -21,6 +21,7 @@
     "agentmail",
     "communication"
   ],
+  "icon": "agentmail",
   "enabled": true,
   "path": "mcp/agentmail.json"
 }

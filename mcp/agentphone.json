@@ -29,6 +29,7 @@
     "agentphone",
     "communication"
   ],
+  "icon": "agentphone",
   "enabled": true,
   "path": "mcp/agentphone.json"
 }

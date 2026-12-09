@@ -37,6 +37,7 @@
     "tasks",
     "productivity"
   ],
+  "icon": "trello",
   "enabled": true,
   "path": "mcp/trello.json"
 }

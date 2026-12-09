@@ -23,6 +23,7 @@
     "research",
     "inspiration"
   ],
+  "icon": "mobbin",
   "enabled": true,
   "path": "mcp/mobbin.json"
 }

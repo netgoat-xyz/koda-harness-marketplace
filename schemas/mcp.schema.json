@@ -34,6 +34,10 @@
       "type": "string",
       "maxLength": 2000
     },
+    "icon": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$"
+    },
     "featured": {
       "type": "boolean"
     },

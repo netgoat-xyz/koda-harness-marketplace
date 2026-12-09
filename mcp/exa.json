@@ -31,6 +31,7 @@
     "web",
     "research"
   ],
+  "icon": "exa",
   "enabled": true,
   "path": "mcp/exa.json"
 }

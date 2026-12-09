@@ -31,6 +31,7 @@
     "nosql",
     "data"
   ],
+  "icon": "mongodb",
   "enabled": true,
   "path": "mcp/mongodb.json"
 }

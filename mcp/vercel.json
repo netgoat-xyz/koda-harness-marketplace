@@ -22,6 +22,7 @@
     "domains",
     "logs"
   ],
+  "icon": "vercel",
   "enabled": true,
   "path": "mcp/vercel.json"
 }

@@ -30,6 +30,7 @@
     "diff",
     "engineering"
   ],
+  "icon": "git",
   "enabled": true,
   "path": "mcp/git.json"
 }

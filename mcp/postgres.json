@@ -28,6 +28,7 @@
     "database",
     "data"
   ],
+  "icon": "postgresql",
   "enabled": true,
   "path": "mcp/postgres.json"
 }

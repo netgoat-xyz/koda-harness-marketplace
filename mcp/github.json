@@ -32,6 +32,7 @@
     "pull-requests",
     "releases"
   ],
+  "icon": "github",
   "enabled": true,
   "path": "mcp/github.json"
 }

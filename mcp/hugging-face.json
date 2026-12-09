@@ -23,6 +23,7 @@
     "spaces",
     "ai"
   ],
+  "icon": "huggingface",
   "enabled": true,
   "path": "mcp/hugging-face.json"
 }

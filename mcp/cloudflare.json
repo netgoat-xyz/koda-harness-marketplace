@@ -22,6 +22,7 @@
     "r2",
     "infrastructure"
   ],
+  "icon": "cloudflare",
   "enabled": true,
   "path": "mcp/cloudflare.json"
 }

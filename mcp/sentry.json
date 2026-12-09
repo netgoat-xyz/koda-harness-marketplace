@@ -22,6 +22,7 @@
     "releases",
     "observability"
   ],
+  "icon": "sentry",
   "enabled": true,
   "path": "mcp/sentry.json"
 }

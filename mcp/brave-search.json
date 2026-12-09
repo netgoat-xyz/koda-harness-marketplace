@@ -29,6 +29,7 @@
     "brave",
     "research"
   ],
+  "icon": "brave",
   "enabled": true,
   "path": "mcp/brave-search.json"
 }

@@ -23,6 +23,7 @@
     "databases",
     "knowledge"
   ],
+  "icon": "notion",
   "enabled": true,
   "path": "mcp/notion.json"
 }

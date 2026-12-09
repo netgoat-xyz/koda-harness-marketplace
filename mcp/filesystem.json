@@ -31,6 +31,7 @@
     "write",
     "utilities"
   ],
+  "icon": "filesystem",
   "enabled": true,
   "path": "mcp/filesystem.json"
 }

@@ -46,6 +46,7 @@
     "docs",
     "sheets"
   ],
+  "icon": "google",
   "enabled": true,
   "path": "mcp/google-workspace.json"
 }

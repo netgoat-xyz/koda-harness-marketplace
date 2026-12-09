@@ -37,6 +37,7 @@
     "automation",
     "web"
   ],
+  "icon": "browserbase",
   "enabled": true,
   "path": "mcp/browserbase.json"
 }

@@ -22,6 +22,7 @@
     "roadmap",
     "engineering"
   ],
+  "icon": "linear",
   "enabled": true,
   "path": "mcp/linear.json"
 }

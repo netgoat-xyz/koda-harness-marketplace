@@ -22,6 +22,7 @@
     "invoices",
     "finance"
   ],
+  "icon": "stripe",
   "enabled": true,
   "path": "mcp/stripe.json"
 }

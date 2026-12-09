@@ -30,6 +30,7 @@
     "audio",
     "ai"
   ],
+  "icon": "elevenlabs",
   "enabled": true,
   "path": "mcp/elevenlabs.json"
 }

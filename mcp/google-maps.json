@@ -29,6 +29,7 @@
     "directions",
     "location"
   ],
+  "icon": "googlemaps",
   "enabled": true,
   "path": "mcp/google-maps.json"
 }

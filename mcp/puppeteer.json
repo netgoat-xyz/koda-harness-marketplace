@@ -20,6 +20,7 @@
     "automation",
     "screenshots"
   ],
+  "icon": "puppeteer",
   "enabled": true,
   "path": "mcp/puppeteer.json"
 }

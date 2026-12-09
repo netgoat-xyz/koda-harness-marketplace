@@ -30,6 +30,7 @@
     "web",
     "research"
   ],
+  "icon": "firecrawl",
   "enabled": true,
   "path": "mcp/firecrawl.json"
 }

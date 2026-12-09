@@ -22,6 +22,7 @@
     "issues",
     "docs"
   ],
+  "icon": "atlassian",
   "enabled": true,
   "path": "mcp/atlassian.json"
 }

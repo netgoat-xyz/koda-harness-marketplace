@@ -23,6 +23,7 @@
     "figjam",
     "slides"
   ],
+  "icon": "figma",
   "enabled": true,
   "path": "mcp/figma.json"
 }

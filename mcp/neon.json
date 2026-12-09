@@ -22,6 +22,7 @@
     "branches",
     "migrations"
   ],
+  "icon": "neon",
   "enabled": true,
   "path": "mcp/neon.json"
 }

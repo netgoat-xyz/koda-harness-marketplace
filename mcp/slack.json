@@ -37,6 +37,7 @@
     "team",
     "communication"
   ],
+  "icon": "slack",
   "enabled": true,
   "path": "mcp/slack.json"
 }

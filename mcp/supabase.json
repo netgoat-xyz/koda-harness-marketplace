@@ -23,6 +23,7 @@
     "auth",
     "storage"
   ],
+  "icon": "supabase",
   "enabled": true,
   "path": "mcp/supabase.json"
 }

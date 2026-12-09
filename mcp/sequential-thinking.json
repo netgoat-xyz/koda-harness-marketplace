@@ -20,6 +20,7 @@
     "thinking",
     "ai"
   ],
+  "icon": "sequential-thinking",
   "enabled": true,
   "path": "mcp/sequential-thinking.json"
 }

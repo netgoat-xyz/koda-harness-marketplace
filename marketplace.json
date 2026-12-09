@@ -348,6 +348,7 @@
         "docs",
         "sheets"
       ],
+      "icon": "google",
       "path": "mcp/google-workspace.json"
     },
     {
@@ -368,6 +369,7 @@
         "onedrive",
         "graph"
       ],
+      "icon": "microsoft",
       "path": "mcp/microsoft-365.json"
     },
     {
@@ -388,6 +390,7 @@
         "research",
         "inspiration"
       ],
+      "icon": "mobbin",
       "path": "mcp/mobbin.json"
     },
     {
@@ -407,6 +410,7 @@
         "domains",
         "logs"
       ],
+      "icon": "vercel",
       "path": "mcp/vercel.json"
     },
     {
@@ -435,6 +439,7 @@
         "pull-requests",
         "releases"
       ],
+      "icon": "github",
       "path": "mcp/github.json"
     },
     {
@@ -455,6 +460,7 @@
         "spaces",
         "ai"
       ],
+      "icon": "huggingface",
       "path": "mcp/hugging-face.json"
     },
     {
@@ -474,6 +480,7 @@
         "r2",
         "infrastructure"
       ],
+      "icon": "cloudflare",
       "path": "mcp/cloudflare.json"
     },
     {
@@ -494,6 +501,7 @@
         "figjam",
         "slides"
       ],
+      "icon": "figma",
       "path": "mcp/figma.json"
     },
     {
@@ -512,6 +520,7 @@
         "agentmail",
         "communication"
       ],
+      "icon": "agentmail",
       "path": "mcp/agentmail.json"
     },
     {
@@ -539,6 +548,7 @@
         "agentphone",
         "communication"
       ],
+      "icon": "agentphone",
       "path": "mcp/agentphone.json"
     },
     {
@@ -559,6 +569,7 @@
         "databases",
         "knowledge"
       ],
+      "icon": "notion",
       "path": "mcp/notion.json"
     },
     {
@@ -591,6 +602,7 @@
         "team",
         "communication"
       ],
+      "icon": "slack",
       "path": "mcp/slack.json"
     },
     {
@@ -610,6 +622,7 @@
         "roadmap",
         "engineering"
       ],
+      "icon": "linear",
       "path": "mcp/linear.json"
     },
     {
@@ -629,6 +642,7 @@
         "issues",
         "docs"
       ],
+      "icon": "atlassian",
       "path": "mcp/atlassian.json"
     },
     {
@@ -648,6 +662,7 @@
         "invoices",
         "finance"
       ],
+      "icon": "stripe",
       "path": "mcp/stripe.json"
     },
     {
@@ -667,6 +682,7 @@
         "releases",
         "observability"
       ],
+      "icon": "sentry",
       "path": "mcp/sentry.json"
     },
     {
@@ -687,6 +703,7 @@
         "auth",
         "storage"
       ],
+      "icon": "supabase",
       "path": "mcp/supabase.json"
     },
     {
@@ -706,6 +723,7 @@
         "branches",
         "migrations"
       ],
+      "icon": "neon",
       "path": "mcp/neon.json"
     },
     {
@@ -732,6 +750,7 @@
         "nosql",
         "data"
       ],
+      "icon": "mongodb",
       "path": "mcp/mongodb.json"
     },
     {
@@ -757,6 +776,7 @@
         "database",
         "data"
       ],
+      "icon": "postgresql",
       "path": "mcp/postgres.json"
     },
     {
@@ -785,6 +805,7 @@
         "write",
         "utilities"
       ],
+      "icon": "filesystem",
       "path": "mcp/filesystem.json"
     },
     {
@@ -805,6 +826,7 @@
         "automation",
         "qa"
       ],
+      "icon": "playwright",
       "path": "mcp/playwright.json"
     },
     {
@@ -823,6 +845,7 @@
         "automation",
         "screenshots"
       ],
+      "icon": "puppeteer",
       "path": "mcp/puppeteer.json"
     },
     {
@@ -855,6 +878,7 @@
         "automation",
         "web"
       ],
+      "icon": "browserbase",
       "path": "mcp/browserbase.json"
     },
     {
@@ -873,6 +897,7 @@
         "context",
         "ai"
       ],
+      "icon": "memory",
       "path": "mcp/memory.json"
     },
     {
@@ -891,6 +916,7 @@
         "thinking",
         "ai"
       ],
+      "icon": "sequential-thinking",
       "path": "mcp/sequential-thinking.json"
     },
     {
@@ -909,6 +935,7 @@
         "markdown",
         "research"
       ],
+      "icon": "fetch",
       "path": "mcp/fetch.json"
     },
     {
@@ -935,6 +962,7 @@
         "diff",
         "engineering"
       ],
+      "icon": "git",
       "path": "mcp/git.json"
     },
     {
@@ -960,6 +988,7 @@
         "brave",
         "research"
       ],
+      "icon": "brave",
       "path": "mcp/brave-search.json"
     },
     {
@@ -987,6 +1016,7 @@
         "web",
         "research"
       ],
+      "icon": "exa",
       "path": "mcp/exa.json"
     },
     {
@@ -1013,6 +1043,7 @@
         "web",
         "research"
       ],
+      "icon": "firecrawl",
       "path": "mcp/firecrawl.json"
     },
     {
@@ -1038,6 +1069,7 @@
         "directions",
         "location"
       ],
+      "icon": "googlemaps",
       "path": "mcp/google-maps.json"
     },
     {
@@ -1064,6 +1096,7 @@
         "spreadsheet",
         "data"
       ],
+      "icon": "airtable",
       "path": "mcp/airtable.json"
     },
     {
@@ -1096,6 +1129,7 @@
         "tasks",
         "productivity"
       ],
+      "icon": "trello",
       "path": "mcp/trello.json"
     },
     {
@@ -1122,6 +1156,7 @@
         "audio",
         "ai"
       ],
+      "icon": "elevenlabs",
       "path": "mcp/elevenlabs.json"
     }
   ]

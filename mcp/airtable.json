@@ -30,6 +30,7 @@
     "spreadsheet",
     "data"
   ],
+  "icon": "airtable",
   "enabled": true,
   "path": "mcp/airtable.json"
 }
