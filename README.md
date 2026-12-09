@@ -39,3 +39,9 @@ Use `bunx` for npm packages and `uvx` for Python packages. OAuth-only remote ser
 - OAuth servers need the user to complete the provider sign-in on first connect.
 - Token servers need a key with the narrowest scopes that make the tools work.
 - The marketplace never stores a secret in this repository. Keys are collected at install time and saved by the local Koda server.
+
+## Categories and icons
+
+MCP manifests carry a `category` (for example `Engineering`, `Design`, or `Productivity`) and an optional `icon` slug. The app groups the catalog by category and renders the matching brand mark. Icons use [Simple Icons](https://simpleicons.org) slugs where one exists; brands without a public mark fall back to a category icon or monogram.
+
+When you add a server, keep the category specific enough to be useful in a filter and reuse an existing icon slug rather than inventing a new one.
