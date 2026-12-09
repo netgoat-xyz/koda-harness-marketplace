@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "playwright",
+  "name": "Playwright",
+  "category": "Engineering",
+  "featured": true,
+  "tagline": "Drive a real browser and inspect the page.",
+  "description": "Microsoft's Playwright MCP server. Navigate, click, type, and read the accessibility tree in a real browser. Useful for QA, UI checks, and web research.",
+  "transport": "stdio",
+  "auth": "none",
+  "command": "bunx",
+  "args": [
+    "@playwright/mcp@latest"
+  ],
+  "env": {},
+  "fields": [],
+  "docsUrl": "https://github.com/microsoft/playwright-mcp",
+  "tags": [
+    "playwright",
+    "browser",
+    "testing",
+    "automation",
+    "qa"
+  ],
+  "enabled": true,
+  "path": "mcp/playwright.json"
+}

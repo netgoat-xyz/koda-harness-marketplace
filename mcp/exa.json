@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "exa",
+  "name": "Exa",
+  "category": "Search",
+  "featured": true,
+  "tagline": "Semantic search built for AI agents.",
+  "description": "Exa's MCP server. Search the web semantically, fetch clean page content, and find sources that keyword search misses. Requires an Exa API key.",
+  "transport": "stdio",
+  "auth": "token",
+  "command": "bunx",
+  "args": [
+    "exa-mcp-server"
+  ],
+  "env": {
+    "EXA_API_KEY": "{{EXA_API_KEY}}"
+  },
+  "fields": [
+    {
+      "key": "EXA_API_KEY",
+      "label": "Exa API key",
+      "placeholder": "exa-…",
+      "secret": true
+    }
+  ],
+  "docsUrl": "https://docs.exa.ai/reference/exa-mcp",
+  "tags": [
+    "exa",
+    "search",
+    "semantic",
+    "web",
+    "research"
+  ],
+  "enabled": true,
+  "path": "mcp/exa.json"
+}

@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "google-maps",
+  "name": "Google Maps",
+  "category": "Location",
+  "tagline": "Places, directions, and local context.",
+  "description": "The community Google Maps MCP server. Search places, get details, compute directions, and add location context to a task.",
+  "transport": "stdio",
+  "auth": "token",
+  "command": "bunx",
+  "args": [
+    "@modelcontextprotocol/server-google-maps"
+  ],
+  "env": {
+    "GOOGLE_MAPS_API_KEY": "{{GOOGLE_MAPS_API_KEY}}"
+  },
+  "fields": [
+    {
+      "key": "GOOGLE_MAPS_API_KEY",
+      "label": "Google Maps API key",
+      "placeholder": "AIza…",
+      "secret": true
+    }
+  ],
+  "docsUrl": "https://github.com/modelcontextprotocol/servers/tree/main/src/google-maps",
+  "tags": [
+    "maps",
+    "places",
+    "directions",
+    "location"
+  ],
+  "enabled": true,
+  "path": "mcp/google-maps.json"
+}

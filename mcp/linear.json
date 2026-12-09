@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "linear",
+  "name": "Linear",
+  "category": "Engineering",
+  "tagline": "Issues, projects, cycles, and roadmaps.",
+  "description": "Linear's official remote MCP server. Find, create, and update issues, projects, comments, cycles, and documents with OAuth.",
+  "transport": "stdio",
+  "auth": "oauth",
+  "command": "bunx",
+  "args": [
+    "mcp-remote",
+    "https://mcp.linear.app/mcp"
+  ],
+  "env": {},
+  "fields": [],
+  "docsUrl": "https://linear.app/docs/mcp",
+  "tags": [
+    "linear",
+    "issues",
+    "projects",
+    "roadmap",
+    "engineering"
+  ],
+  "enabled": true,
+  "path": "mcp/linear.json"
+}

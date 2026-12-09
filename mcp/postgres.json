@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "postgres",
+  "name": "PostgreSQL",
+  "category": "Data",
+  "tagline": "Read a Postgres database with SQL.",
+  "description": "The community PostgreSQL MCP server. Connect with a read-only role and inspect schemas, tables, and query results. Use a dedicated database user, not your admin account.",
+  "transport": "stdio",
+  "auth": "token",
+  "command": "bunx",
+  "args": [
+    "@modelcontextprotocol/server-postgres",
+    "{{DATABASE_URL}}"
+  ],
+  "env": {},
+  "fields": [
+    {
+      "key": "DATABASE_URL",
+      "label": "PostgreSQL connection URL",
+      "placeholder": "postgresql://readonly:…@host:5432/db",
+      "secret": true
+    }
+  ],
+  "docsUrl": "https://github.com/modelcontextprotocol/servers/tree/main/src/postgres",
+  "tags": [
+    "postgres",
+    "sql",
+    "database",
+    "data"
+  ],
+  "enabled": true,
+  "path": "mcp/postgres.json"
+}

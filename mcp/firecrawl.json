@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "firecrawl",
+  "name": "Firecrawl",
+  "category": "Web",
+  "tagline": "Scrape, crawl, and map a website.",
+  "description": "Firecrawl's MCP server. Scrape a page into markdown, crawl a site, map its URLs, and extract structured data with an API key.",
+  "transport": "stdio",
+  "auth": "token",
+  "command": "bunx",
+  "args": [
+    "firecrawl-mcp"
+  ],
+  "env": {
+    "FIRECRAWL_API_KEY": "{{FIRECRAWL_API_KEY}}"
+  },
+  "fields": [
+    {
+      "key": "FIRECRAWL_API_KEY",
+      "label": "Firecrawl API key",
+      "placeholder": "fc-…",
+      "secret": true
+    }
+  ],
+  "docsUrl": "https://docs.firecrawl.dev/mcp-server",
+  "tags": [
+    "firecrawl",
+    "scrape",
+    "crawl",
+    "web",
+    "research"
+  ],
+  "enabled": true,
+  "path": "mcp/firecrawl.json"
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "elevenlabs",
+  "name": "ElevenLabs",
+  "category": "AI",
+  "tagline": "Speech, voices, and audio generation.",
+  "description": "ElevenLabs' MCP server. Generate speech, list voices, and work with audio assets from an agent. Requires an ElevenLabs API key.",
+  "transport": "stdio",
+  "auth": "token",
+  "command": "bunx",
+  "args": [
+    "elevenlabs-mcp"
+  ],
+  "env": {
+    "ELEVENLABS_API_KEY": "{{ELEVENLABS_API_KEY}}"
+  },
+  "fields": [
+    {
+      "key": "ELEVENLABS_API_KEY",
+      "label": "ElevenLabs API key",
+      "placeholder": "sk_…",
+      "secret": true
+    }
+  ],
+  "docsUrl": "https://github.com/elevenlabs/elevenlabs-mcp",
+  "tags": [
+    "elevenlabs",
+    "speech",
+    "voice",
+    "audio",
+    "ai"
+  ],
+  "enabled": true,
+  "path": "mcp/elevenlabs.json"
+}

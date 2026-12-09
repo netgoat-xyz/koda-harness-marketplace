@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "stripe",
+  "name": "Stripe",
+  "category": "Finance",
+  "tagline": "Payments, customers, invoices, and docs.",
+  "description": "Stripe's official remote MCP server. Read account data, work with customers and payments, search Stripe documentation, and prepare API calls with OAuth.",
+  "transport": "stdio",
+  "auth": "oauth",
+  "command": "bunx",
+  "args": [
+    "mcp-remote",
+    "https://mcp.stripe.com"
+  ],
+  "env": {},
+  "fields": [],
+  "docsUrl": "https://docs.stripe.com/mcp",
+  "tags": [
+    "stripe",
+    "payments",
+    "billing",
+    "invoices",
+    "finance"
+  ],
+  "enabled": true,
+  "path": "mcp/stripe.json"
+}

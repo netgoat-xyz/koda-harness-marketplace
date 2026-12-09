@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "sentry",
+  "name": "Sentry",
+  "category": "Engineering",
+  "tagline": "Errors, traces, releases, and project health.",
+  "description": "Sentry's remote MCP server. Inspect issues, events, traces, releases, and project health, then connect the error to the change that caused it.",
+  "transport": "stdio",
+  "auth": "oauth",
+  "command": "bunx",
+  "args": [
+    "mcp-remote",
+    "https://mcp.sentry.dev/mcp"
+  ],
+  "env": {},
+  "fields": [],
+  "docsUrl": "https://docs.sentry.io/product/sentry-mcp",
+  "tags": [
+    "sentry",
+    "errors",
+    "traces",
+    "releases",
+    "observability"
+  ],
+  "enabled": true,
+  "path": "mcp/sentry.json"
+}

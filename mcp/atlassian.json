@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "atlassian",
+  "name": "Atlassian",
+  "category": "Engineering",
+  "tagline": "Jira, Confluence, and team knowledge.",
+  "description": "Atlassian's remote MCP server. Work with Jira issues and projects, search Confluence, and connect delivery work to the docs around it.",
+  "transport": "stdio",
+  "auth": "oauth",
+  "command": "bunx",
+  "args": [
+    "mcp-remote",
+    "https://mcp.atlassian.com/v1/sse"
+  ],
+  "env": {},
+  "fields": [],
+  "docsUrl": "https://support.atlassian.com/rovo/docs/use-the-atlassian-remote-mcp-server",
+  "tags": [
+    "atlassian",
+    "jira",
+    "confluence",
+    "issues",
+    "docs"
+  ],
+  "enabled": true,
+  "path": "mcp/atlassian.json"
+}

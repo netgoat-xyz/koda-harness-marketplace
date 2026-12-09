@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "vercel",
+  "name": "Vercel",
+  "category": "Infrastructure",
+  "tagline": "Deployments, projects, domains, and logs.",
+  "description": "Vercel's remote MCP server. Inspect deployments, runtime errors, projects, domains, environment variables, and platform activity from a chat.",
+  "transport": "stdio",
+  "auth": "oauth",
+  "command": "bunx",
+  "args": [
+    "mcp-remote",
+    "https://mcp.vercel.com"
+  ],
+  "env": {},
+  "fields": [],
+  "docsUrl": "https://vercel.com/docs/mcp",
+  "tags": [
+    "vercel",
+    "deployments",
+    "hosting",
+    "domains",
+    "logs"
+  ],
+  "enabled": true,
+  "path": "mcp/vercel.json"
+}

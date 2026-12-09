@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "filesystem",
+  "name": "Filesystem",
+  "category": "Utilities",
+  "tagline": "Read and write files in one folder.",
+  "description": "The official filesystem MCP server. Give an agent access to one directory, not the whole machine. Start with a narrow path and a read-only workflow.",
+  "transport": "stdio",
+  "auth": "none",
+  "command": "bunx",
+  "args": [
+    "@modelcontextprotocol/server-filesystem",
+    "{{WORKSPACE_PATH}}"
+  ],
+  "env": {},
+  "fields": [
+    {
+      "key": "WORKSPACE_PATH",
+      "label": "Folder to expose",
+      "placeholder": ".",
+      "default": ".",
+      "secret": false,
+      "help": "Absolute path or a path relative to the Koda server. Keep it narrow."
+    }
+  ],
+  "docsUrl": "https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem",
+  "tags": [
+    "files",
+    "local",
+    "read",
+    "write",
+    "utilities"
+  ],
+  "enabled": true,
+  "path": "mcp/filesystem.json"
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "google-workspace",
+  "name": "Google Workspace",
+  "category": "Productivity",
+  "featured": true,
+  "tagline": "Gmail, Calendar, Drive, Docs, and Sheets.",
+  "description": "Full natural-language control of Google Workspace through the community workspace-mcp server. Reads and writes Gmail, Calendar, Drive, Docs, Sheets, Slides, Tasks, Contacts, and Chat. Requires a Google Cloud OAuth desktop client.",
+  "transport": "stdio",
+  "auth": "token",
+  "command": "uvx",
+  "args": [
+    "workspace-mcp",
+    "--tools",
+    "gmail",
+    "drive",
+    "calendar",
+    "docs",
+    "sheets"
+  ],
+  "env": {
+    "GOOGLE_OAUTH_CLIENT_ID": "{{GOOGLE_OAUTH_CLIENT_ID}}",
+    "GOOGLE_OAUTH_CLIENT_SECRET": "{{GOOGLE_OAUTH_CLIENT_SECRET}}"
+  },
+  "fields": [
+    {
+      "key": "GOOGLE_OAUTH_CLIENT_ID",
+      "label": "Google OAuth client ID",
+      "placeholder": "1234567890-abc.apps.googleusercontent.com",
+      "secret": false,
+      "help": "Create a Desktop app OAuth client in Google Cloud Console."
+    },
+    {
+      "key": "GOOGLE_OAUTH_CLIENT_SECRET",
+      "label": "Google OAuth client secret",
+      "placeholder": "GOCSPX-…",
+      "secret": true
+    }
+  ],
+  "docsUrl": "https://workspacemcp.com/quick-start",
+  "tags": [
+    "google",
+    "gmail",
+    "calendar",
+    "drive",
+    "docs",
+    "sheets"
+  ],
+  "enabled": true,
+  "path": "mcp/google-workspace.json"
+}

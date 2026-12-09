@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "fetch",
+  "name": "Fetch",
+  "category": "Web",
+  "tagline": "Fetch a URL and turn it into clean text.",
+  "description": "The official fetch MCP server. Retrieve a web page and convert it to markdown for reading, summarizing, or extracting structured content.",
+  "transport": "stdio",
+  "auth": "none",
+  "command": "uvx",
+  "args": [
+    "mcp-server-fetch"
+  ],
+  "env": {},
+  "fields": [],
+  "docsUrl": "https://github.com/modelcontextprotocol/servers/tree/main/src/fetch",
+  "tags": [
+    "fetch",
+    "web",
+    "markdown",
+    "research"
+  ],
+  "enabled": true,
+  "path": "mcp/fetch.json"
+}

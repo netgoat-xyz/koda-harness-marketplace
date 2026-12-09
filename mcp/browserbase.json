@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "browserbase",
+  "name": "Browserbase",
+  "category": "Web",
+  "tagline": "Cloud browsers for agents.",
+  "description": "Browserbase's MCP server. Run a managed cloud browser with Stagehand, navigate sites, and extract structured data without maintaining a local Chrome.",
+  "transport": "stdio",
+  "auth": "token",
+  "command": "bunx",
+  "args": [
+    "@browserbasehq/mcp"
+  ],
+  "env": {
+    "BROWSERBASE_API_KEY": "{{BROWSERBASE_API_KEY}}",
+    "BROWSERBASE_PROJECT_ID": "{{BROWSERBASE_PROJECT_ID}}"
+  },
+  "fields": [
+    {
+      "key": "BROWSERBASE_API_KEY",
+      "label": "Browserbase API key",
+      "placeholder": "bb_…",
+      "secret": true
+    },
+    {
+      "key": "BROWSERBASE_PROJECT_ID",
+      "label": "Browserbase project ID",
+      "placeholder": "project id",
+      "secret": false
+    }
+  ],
+  "docsUrl": "https://docs.browserbase.com/integrations/mcp",
+  "tags": [
+    "browserbase",
+    "browser",
+    "cloud",
+    "automation",
+    "web"
+  ],
+  "enabled": true,
+  "path": "mcp/browserbase.json"
+}

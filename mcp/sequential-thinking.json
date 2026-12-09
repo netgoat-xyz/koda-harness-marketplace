@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "sequential-thinking",
+  "name": "Sequential Thinking",
+  "category": "AI",
+  "tagline": "Step through a hard problem in order.",
+  "description": "The official sequential thinking MCP server. Gives the model a structured scratchpad for branching, revising, and verifying a chain of reasoning.",
+  "transport": "stdio",
+  "auth": "none",
+  "command": "bunx",
+  "args": [
+    "@modelcontextprotocol/server-sequential-thinking"
+  ],
+  "env": {},
+  "fields": [],
+  "docsUrl": "https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking",
+  "tags": [
+    "reasoning",
+    "planning",
+    "thinking",
+    "ai"
+  ],
+  "enabled": true,
+  "path": "mcp/sequential-thinking.json"
+}

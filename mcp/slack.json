@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "slack",
+  "name": "Slack",
+  "category": "Communication",
+  "tagline": "Channels, messages, threads, and search.",
+  "description": "The community Slack MCP server. Read channels, post messages, reply in threads, and search a workspace with a bot token.",
+  "transport": "stdio",
+  "auth": "token",
+  "command": "bunx",
+  "args": [
+    "@modelcontextprotocol/server-slack"
+  ],
+  "env": {
+    "SLACK_BOT_TOKEN": "{{SLACK_BOT_TOKEN}}",
+    "SLACK_TEAM_ID": "{{SLACK_TEAM_ID}}"
+  },
+  "fields": [
+    {
+      "key": "SLACK_BOT_TOKEN",
+      "label": "Slack bot token",
+      "placeholder": "xoxb-…",
+      "secret": true
+    },
+    {
+      "key": "SLACK_TEAM_ID",
+      "label": "Slack team ID",
+      "placeholder": "T01234567",
+      "secret": false
+    }
+  ],
+  "docsUrl": "https://github.com/modelcontextprotocol/servers/tree/main/src/slack",
+  "tags": [
+    "slack",
+    "messages",
+    "channels",
+    "team",
+    "communication"
+  ],
+  "enabled": true,
+  "path": "mcp/slack.json"
+}

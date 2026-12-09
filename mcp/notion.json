@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "notion",
+  "name": "Notion",
+  "category": "Knowledge",
+  "featured": true,
+  "tagline": "Search, read, and update a Notion workspace.",
+  "description": "Notion's remote MCP server. Search the workspace and connected apps, read pages, update databases, and create documents with OAuth.",
+  "transport": "stdio",
+  "auth": "oauth",
+  "command": "bunx",
+  "args": [
+    "mcp-remote",
+    "https://mcp.notion.com/mcp"
+  ],
+  "env": {},
+  "fields": [],
+  "docsUrl": "https://developers.notion.com/docs/mcp",
+  "tags": [
+    "notion",
+    "docs",
+    "wiki",
+    "databases",
+    "knowledge"
+  ],
+  "enabled": true,
+  "path": "mcp/notion.json"
+}

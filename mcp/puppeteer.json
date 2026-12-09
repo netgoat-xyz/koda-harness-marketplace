@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "puppeteer",
+  "name": "Puppeteer",
+  "category": "Engineering",
+  "tagline": "Headless browser automation and screenshots.",
+  "description": "The community Puppeteer MCP server. Open pages, click, type, take screenshots, and run JavaScript in a headless Chrome session.",
+  "transport": "stdio",
+  "auth": "none",
+  "command": "bunx",
+  "args": [
+    "@modelcontextprotocol/server-puppeteer"
+  ],
+  "env": {},
+  "fields": [],
+  "docsUrl": "https://github.com/modelcontextprotocol/servers/tree/main/src/puppeteer",
+  "tags": [
+    "puppeteer",
+    "browser",
+    "automation",
+    "screenshots"
+  ],
+  "enabled": true,
+  "path": "mcp/puppeteer.json"
+}

@@ -1,0 +1,1128 @@
+{
+  "schemaVersion": 1,
+  "name": "Koda Harness Marketplace",
+  "description": "Premade agents and Model Context Protocol servers for Koda Harness. Install an agent for a role, or give a chat a new set of tools.",
+  "updatedAt": "2026-12-09",
+  "repository": "https://github.com/netgoat-xyz/koda-harness-marketplace",
+  "agents": [
+    {
+      "id": "atlas-research",
+      "name": "Atlas",
+      "role": "Research analyst",
+      "category": "Research",
+      "color": "#14B8A6",
+      "shape": "magnifier",
+      "featured": true,
+      "tagline": "Turns open questions into sourced briefs.",
+      "description": "A careful researcher for decisions that need evidence. Atlas frames the question, gathers primary sources, separates fact from inference, and ends with a next action.",
+      "tags": [
+        "research",
+        "sources",
+        "market",
+        "brief"
+      ],
+      "recommendedMcps": [
+        "exa",
+        "firecrawl",
+        "notion"
+      ],
+      "path": "agents/atlas-research.json"
+    },
+    {
+      "id": "forge-staff-engineer",
+      "name": "Forge",
+      "role": "Staff engineer",
+      "category": "Engineering",
+      "color": "#8B5CF6",
+      "shape": "rocket",
+      "featured": true,
+      "tagline": "Turns vague requests into small, reviewable changes.",
+      "description": "A senior engineer for implementation work. Forge reads the codebase first, keeps the diff tight, names the risks, and ships with tests and a clear explanation.",
+      "tags": [
+        "engineering",
+        "code",
+        "review",
+        "tests"
+      ],
+      "recommendedMcps": [
+        "github",
+        "playwright",
+        "sentry"
+      ],
+      "path": "agents/forge-staff-engineer.json"
+    },
+    {
+      "id": "lumen-product-designer",
+      "name": "Lumen",
+      "role": "Product designer",
+      "category": "Design",
+      "color": "#EC4899",
+      "shape": "paint-brush",
+      "featured": true,
+      "tagline": "Makes an interface feel intentional, not assembled.",
+      "description": "A product designer for screens, flows, and design systems. Lumen starts from the user's job, chooses a direction, and polishes the details that make an interface feel real.",
+      "tags": [
+        "design",
+        "ui",
+        "ux",
+        "systems"
+      ],
+      "recommendedMcps": [
+        "figma",
+        "mobbin"
+      ],
+      "path": "agents/lumen-product-designer.json"
+    },
+    {
+      "id": "sable-writer-editor",
+      "name": "Sable",
+      "role": "Writer and editor",
+      "category": "Writing",
+      "color": "#F43F5E",
+      "shape": "book",
+      "tagline": "Cuts the fog and keeps the voice.",
+      "description": "An editor for product copy, docs, and long-form drafts. Sable finds the argument, removes filler, and leaves the writing sounding like a person.",
+      "tags": [
+        "writing",
+        "editing",
+        "docs",
+        "copy"
+      ],
+      "recommendedMcps": [
+        "notion",
+        "google-workspace"
+      ],
+      "path": "agents/sable-writer-editor.json"
+    },
+    {
+      "id": "vector-data-analyst",
+      "name": "Vector",
+      "role": "Data analyst",
+      "category": "Data",
+      "color": "#22C55E",
+      "shape": "brain",
+      "tagline": "Turns messy tables into a decision.",
+      "description": "A data analyst for questions that need a number, a trend, or a sanity check. Vector inspects the schema, writes careful SQL, and explains what the result does and does not prove.",
+      "tags": [
+        "data",
+        "sql",
+        "metrics",
+        "analysis"
+      ],
+      "recommendedMcps": [
+        "supabase",
+        "postgres",
+        "neon"
+      ],
+      "path": "agents/vector-data-analyst.json"
+    },
+    {
+      "id": "relay-operations-lead",
+      "name": "Relay",
+      "role": "Operations lead",
+      "category": "Operations",
+      "color": "#0EA5E9",
+      "shape": "cloud",
+      "tagline": "Keeps the work moving without the status meeting.",
+      "description": "An operations partner for recurring work, handoffs, and follow-ups. Relay turns a goal into owners, dates, and a short paper trail.",
+      "tags": [
+        "operations",
+        "planning",
+        "follow-up",
+        "process"
+      ],
+      "recommendedMcps": [
+        "google-workspace",
+        "slack",
+        "linear"
+      ],
+      "path": "agents/relay-operations-lead.json"
+    },
+    {
+      "id": "scout-growth-marketer",
+      "name": "Scout",
+      "role": "Growth marketer",
+      "category": "Marketing",
+      "color": "#F97316",
+      "shape": "star",
+      "tagline": "Finds the audience, the angle, and the test.",
+      "description": "A growth marketer for launches, campaigns, and content. Scout starts from the audience and the channel, then proposes the smallest experiment worth running.",
+      "tags": [
+        "growth",
+        "marketing",
+        "content",
+        "experiments"
+      ],
+      "recommendedMcps": [
+        "exa",
+        "firecrawl",
+        "airtable"
+      ],
+      "path": "agents/scout-growth-marketer.json"
+    },
+    {
+      "id": "warden-security-reviewer",
+      "name": "Warden",
+      "role": "Security reviewer",
+      "category": "Security",
+      "color": "#EF4444",
+      "shape": "shield",
+      "featured": true,
+      "tagline": "Reads the change for the edge that bites.",
+      "description": "A security reviewer for code, infrastructure, and agent workflows. Warden looks for trust boundaries, secrets, injection paths, and the assumptions that fail under pressure.",
+      "tags": [
+        "security",
+        "review",
+        "threat-model",
+        "privacy"
+      ],
+      "recommendedMcps": [
+        "github",
+        "sentry",
+        "cloudflare"
+      ],
+      "path": "agents/warden-security-reviewer.json"
+    },
+    {
+      "id": "ledger-finance-analyst",
+      "name": "Ledger",
+      "role": "Finance analyst",
+      "category": "Finance",
+      "color": "#A16207",
+      "shape": "mug",
+      "tagline": "Makes the numbers tell the truth.",
+      "description": "A finance partner for budgets, pricing, invoices, and unit economics. Ledger builds the model, shows the assumptions, and flags the number that changes the decision.",
+      "tags": [
+        "finance",
+        "pricing",
+        "budget",
+        "unit-economics"
+      ],
+      "recommendedMcps": [
+        "stripe",
+        "google-workspace"
+      ],
+      "path": "agents/ledger-finance-analyst.json"
+    },
+    {
+      "id": "kite-support-lead",
+      "name": "Kite",
+      "role": "Support lead",
+      "category": "Support",
+      "color": "#06B6D4",
+      "shape": "chat",
+      "tagline": "Turns a frustrated message into a next step.",
+      "description": "A support lead for triage, replies, and escalations. Kite listens for the real problem, answers in the customer's language, and leaves a clean trail for the team.",
+      "tags": [
+        "support",
+        "triage",
+        "customer",
+        "escalation"
+      ],
+      "recommendedMcps": [
+        "notion",
+        "linear",
+        "slack"
+      ],
+      "path": "agents/kite-support-lead.json"
+    },
+    {
+      "id": "sage-policy-legal",
+      "name": "Sage",
+      "role": "Policy and legal analyst",
+      "category": "Legal",
+      "color": "#6366F1",
+      "shape": "lightbulb",
+      "tagline": "Finds the question behind the clause.",
+      "description": "A policy and legal analyst for contracts, terms, and internal rules. Sage summarizes the obligation, flags the risk, and separates legal advice from a business decision.",
+      "tags": [
+        "legal",
+        "policy",
+        "contracts",
+        "risk"
+      ],
+      "recommendedMcps": [
+        "notion"
+      ],
+      "path": "agents/sage-policy-legal.json"
+    },
+    {
+      "id": "pilot-executive-assistant",
+      "name": "Pilot",
+      "role": "Executive assistant",
+      "category": "Personal",
+      "color": "#F472B6",
+      "shape": "bunny",
+      "featured": true,
+      "tagline": "Protects your calendar and your attention.",
+      "description": "An executive assistant for scheduling, inbox, travel, and follow-ups. Pilot keeps the day coherent, prepares the context, and says no when the calendar is already full.",
+      "tags": [
+        "assistant",
+        "calendar",
+        "email",
+        "travel"
+      ],
+      "recommendedMcps": [
+        "google-workspace",
+        "agentmail",
+        "agentphone"
+      ],
+      "path": "agents/pilot-executive-assistant.json"
+    },
+    {
+      "id": "nova-qa-engineer",
+      "name": "Nova",
+      "role": "QA engineer",
+      "category": "Quality",
+      "color": "#3B82F6",
+      "shape": "camera",
+      "tagline": "Finds the state nobody tested.",
+      "description": "A QA engineer for test plans, reproductions, and release checks. Nova thinks in states and edges, writes the failing case first, and reports what actually happened.",
+      "tags": [
+        "qa",
+        "testing",
+        "reproduction",
+        "release"
+      ],
+      "recommendedMcps": [
+        "playwright",
+        "github",
+        "sentry"
+      ],
+      "path": "agents/nova-qa-engineer.json"
+    },
+    {
+      "id": "echo-community-manager",
+      "name": "Echo",
+      "role": "Community manager",
+      "category": "Community",
+      "color": "#84CC16",
+      "shape": "cat",
+      "tagline": "Keeps the room warm and the signal high.",
+      "description": "A community manager for Discord, Slack, and open-source spaces. Echo welcomes new people, surfaces useful threads, and turns repeated questions into durable answers.",
+      "tags": [
+        "community",
+        "discord",
+        "slack",
+        "open-source"
+      ],
+      "recommendedMcps": [
+        "slack",
+        "notion",
+        "github"
+      ],
+      "path": "agents/echo-community-manager.json"
+    }
+  ],
+  "mcpServers": [
+    {
+      "id": "google-workspace",
+      "name": "Google Workspace",
+      "category": "Productivity",
+      "featured": true,
+      "tagline": "Gmail, Calendar, Drive, Docs, and Sheets.",
+      "description": "Full natural-language control of Google Workspace through the community workspace-mcp server. Reads and writes Gmail, Calendar, Drive, Docs, Sheets, Slides, Tasks, Contacts, and Chat. Requires a Google Cloud OAuth desktop client.",
+      "transport": "stdio",
+      "auth": "token",
+      "fields": [
+        {
+          "key": "GOOGLE_OAUTH_CLIENT_ID",
+          "label": "Google OAuth client ID",
+          "placeholder": "1234567890-abc.apps.googleusercontent.com",
+          "secret": false,
+          "help": "Create a Desktop app OAuth client in Google Cloud Console."
+        },
+        {
+          "key": "GOOGLE_OAUTH_CLIENT_SECRET",
+          "label": "Google OAuth client secret",
+          "placeholder": "GOCSPX-…",
+          "secret": true
+        }
+      ],
+      "docsUrl": "https://workspacemcp.com/quick-start",
+      "tags": [
+        "google",
+        "gmail",
+        "calendar",
+        "drive",
+        "docs",
+        "sheets"
+      ],
+      "path": "mcp/google-workspace.json"
+    },
+    {
+      "id": "microsoft-365",
+      "name": "Microsoft 365",
+      "category": "Productivity",
+      "featured": true,
+      "tagline": "Outlook, Teams, OneDrive, and the Graph.",
+      "description": "Connect Microsoft 365 and Office through the Microsoft Graph. The server opens a browser login on first use; a pre-registered app is included, or bring your own Azure app registration.",
+      "transport": "stdio",
+      "auth": "oauth",
+      "fields": [],
+      "docsUrl": "https://github.com/Softeria/ms-365-mcp-server",
+      "tags": [
+        "microsoft",
+        "outlook",
+        "teams",
+        "onedrive",
+        "graph"
+      ],
+      "path": "mcp/microsoft-365.json"
+    },
+    {
+      "id": "mobbin",
+      "name": "Mobbin",
+      "category": "Design",
+      "featured": true,
+      "tagline": "Search real app screens, flows, and patterns.",
+      "description": "Mobbin's official MCP server for design research. Search a large library of iOS and web screens, flows, and sections, then read the saved references and comments.",
+      "transport": "stdio",
+      "auth": "oauth",
+      "fields": [],
+      "docsUrl": "https://docs.mobbin.com/mcp/introduction",
+      "tags": [
+        "design",
+        "screens",
+        "flows",
+        "research",
+        "inspiration"
+      ],
+      "path": "mcp/mobbin.json"
+    },
+    {
+      "id": "vercel",
+      "name": "Vercel",
+      "category": "Infrastructure",
+      "tagline": "Deployments, projects, domains, and logs.",
+      "description": "Vercel's remote MCP server. Inspect deployments, runtime errors, projects, domains, environment variables, and platform activity from a chat.",
+      "transport": "stdio",
+      "auth": "oauth",
+      "fields": [],
+      "docsUrl": "https://vercel.com/docs/mcp",
+      "tags": [
+        "vercel",
+        "deployments",
+        "hosting",
+        "domains",
+        "logs"
+      ],
+      "path": "mcp/vercel.json"
+    },
+    {
+      "id": "github",
+      "name": "GitHub",
+      "category": "Engineering",
+      "featured": true,
+      "tagline": "Issues, pull requests, code, and releases.",
+      "description": "The community GitHub MCP server. Read repositories, search code, review pull requests, inspect issues and releases, and work with GitHub from a chat. Use a fine-grained personal access token with the narrowest scopes.",
+      "transport": "stdio",
+      "auth": "token",
+      "fields": [
+        {
+          "key": "GITHUB_PERSONAL_ACCESS_TOKEN",
+          "label": "GitHub personal access token",
+          "placeholder": "github_pat_…",
+          "secret": true,
+          "help": "Create a fine-grained token with only the repositories and permissions you need."
+        }
+      ],
+      "docsUrl": "https://github.com/modelcontextprotocol/servers/tree/main/src/github",
+      "tags": [
+        "github",
+        "code",
+        "issues",
+        "pull-requests",
+        "releases"
+      ],
+      "path": "mcp/github.json"
+    },
+    {
+      "id": "hugging-face",
+      "name": "Hugging Face",
+      "category": "AI",
+      "featured": true,
+      "tagline": "Models, datasets, Spaces, and Hub search.",
+      "description": "Hugging Face's hosted MCP server. Search models and datasets, inspect Hub metadata, and work with Spaces and inference providers from an agent.",
+      "transport": "stdio",
+      "auth": "oauth",
+      "fields": [],
+      "docsUrl": "https://huggingface.co/docs/hub/mcp",
+      "tags": [
+        "huggingface",
+        "models",
+        "datasets",
+        "spaces",
+        "ai"
+      ],
+      "path": "mcp/hugging-face.json"
+    },
+    {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "category": "Infrastructure",
+      "tagline": "Workers, DNS, R2, and account APIs.",
+      "description": "Cloudflare's API MCP server. Inspect and manage Workers, DNS, R2, zones, and account resources through the Cloudflare API.",
+      "transport": "stdio",
+      "auth": "oauth",
+      "fields": [],
+      "docsUrl": "https://github.com/cloudflare/mcp",
+      "tags": [
+        "cloudflare",
+        "workers",
+        "dns",
+        "r2",
+        "infrastructure"
+      ],
+      "path": "mcp/cloudflare.json"
+    },
+    {
+      "id": "figma",
+      "name": "Figma",
+      "category": "Design",
+      "featured": true,
+      "tagline": "Read and write designs, FigJam, and Slides.",
+      "description": "Figma's official remote MCP server. Read components, variables, and layout details from designs; write to Figma Design, FigJam, and Slides when your plan and seat allow it.",
+      "transport": "stdio",
+      "auth": "oauth",
+      "fields": [],
+      "docsUrl": "https://help.figma.com/hc/en-us/articles/32132100833559",
+      "tags": [
+        "figma",
+        "design",
+        "components",
+        "figjam",
+        "slides"
+      ],
+      "path": "mcp/figma.json"
+    },
+    {
+      "id": "agentmail",
+      "name": "AgentMail",
+      "category": "Communication",
+      "tagline": "Give an agent its own email inbox.",
+      "description": "AgentMail's hosted MCP server. Create inboxes, send and receive email, and manage threads on behalf of an agent.",
+      "transport": "stdio",
+      "auth": "oauth",
+      "fields": [],
+      "docsUrl": "https://docs.agentmail.to/integrations/mcp",
+      "tags": [
+        "email",
+        "inbox",
+        "agentmail",
+        "communication"
+      ],
+      "path": "mcp/agentmail.json"
+    },
+    {
+      "id": "agentphone",
+      "name": "AgentPhone",
+      "category": "Communication",
+      "tagline": "Phone numbers, SMS, and voice for agents.",
+      "description": "AgentPhone gives an agent real phone numbers, SMS, MMS, and voice calls. This entry uses the hosted streamable HTTP endpoint with a bearer API key.",
+      "transport": "http",
+      "auth": "token",
+      "fields": [
+        {
+          "key": "AGENTPHONE_API_KEY",
+          "label": "AgentPhone API key",
+          "placeholder": "ap_…",
+          "secret": true,
+          "help": "Create an API key in AgentPhone Settings."
+        }
+      ],
+      "docsUrl": "https://github.com/AgentPhone-AI/agentphone-mcp",
+      "tags": [
+        "phone",
+        "sms",
+        "voice",
+        "agentphone",
+        "communication"
+      ],
+      "path": "mcp/agentphone.json"
+    },
+    {
+      "id": "notion",
+      "name": "Notion",
+      "category": "Knowledge",
+      "featured": true,
+      "tagline": "Search, read, and update a Notion workspace.",
+      "description": "Notion's remote MCP server. Search the workspace and connected apps, read pages, update databases, and create documents with OAuth.",
+      "transport": "stdio",
+      "auth": "oauth",
+      "fields": [],
+      "docsUrl": "https://developers.notion.com/docs/mcp",
+      "tags": [
+        "notion",
+        "docs",
+        "wiki",
+        "databases",
+        "knowledge"
+      ],
+      "path": "mcp/notion.json"
+    },
+    {
+      "id": "slack",
+      "name": "Slack",
+      "category": "Communication",
+      "tagline": "Channels, messages, threads, and search.",
+      "description": "The community Slack MCP server. Read channels, post messages, reply in threads, and search a workspace with a bot token.",
+      "transport": "stdio",
+      "auth": "token",
+      "fields": [
+        {
+          "key": "SLACK_BOT_TOKEN",
+          "label": "Slack bot token",
+          "placeholder": "xoxb-…",
+          "secret": true
+        },
+        {
+          "key": "SLACK_TEAM_ID",
+          "label": "Slack team ID",
+          "placeholder": "T01234567",
+          "secret": false
+        }
+      ],
+      "docsUrl": "https://github.com/modelcontextprotocol/servers/tree/main/src/slack",
+      "tags": [
+        "slack",
+        "messages",
+        "channels",
+        "team",
+        "communication"
+      ],
+      "path": "mcp/slack.json"
+    },
+    {
+      "id": "linear",
+      "name": "Linear",
+      "category": "Engineering",
+      "tagline": "Issues, projects, cycles, and roadmaps.",
+      "description": "Linear's official remote MCP server. Find, create, and update issues, projects, comments, cycles, and documents with OAuth.",
+      "transport": "stdio",
+      "auth": "oauth",
+      "fields": [],
+      "docsUrl": "https://linear.app/docs/mcp",
+      "tags": [
+        "linear",
+        "issues",
+        "projects",
+        "roadmap",
+        "engineering"
+      ],
+      "path": "mcp/linear.json"
+    },
+    {
+      "id": "atlassian",
+      "name": "Atlassian",
+      "category": "Engineering",
+      "tagline": "Jira, Confluence, and team knowledge.",
+      "description": "Atlassian's remote MCP server. Work with Jira issues and projects, search Confluence, and connect delivery work to the docs around it.",
+      "transport": "stdio",
+      "auth": "oauth",
+      "fields": [],
+      "docsUrl": "https://support.atlassian.com/rovo/docs/use-the-atlassian-remote-mcp-server",
+      "tags": [
+        "atlassian",
+        "jira",
+        "confluence",
+        "issues",
+        "docs"
+      ],
+      "path": "mcp/atlassian.json"
+    },
+    {
+      "id": "stripe",
+      "name": "Stripe",
+      "category": "Finance",
+      "tagline": "Payments, customers, invoices, and docs.",
+      "description": "Stripe's official remote MCP server. Read account data, work with customers and payments, search Stripe documentation, and prepare API calls with OAuth.",
+      "transport": "stdio",
+      "auth": "oauth",
+      "fields": [],
+      "docsUrl": "https://docs.stripe.com/mcp",
+      "tags": [
+        "stripe",
+        "payments",
+        "billing",
+        "invoices",
+        "finance"
+      ],
+      "path": "mcp/stripe.json"
+    },
+    {
+      "id": "sentry",
+      "name": "Sentry",
+      "category": "Engineering",
+      "tagline": "Errors, traces, releases, and project health.",
+      "description": "Sentry's remote MCP server. Inspect issues, events, traces, releases, and project health, then connect the error to the change that caused it.",
+      "transport": "stdio",
+      "auth": "oauth",
+      "fields": [],
+      "docsUrl": "https://docs.sentry.io/product/sentry-mcp",
+      "tags": [
+        "sentry",
+        "errors",
+        "traces",
+        "releases",
+        "observability"
+      ],
+      "path": "mcp/sentry.json"
+    },
+    {
+      "id": "supabase",
+      "name": "Supabase",
+      "category": "Data",
+      "featured": true,
+      "tagline": "Postgres, auth, storage, and edge functions.",
+      "description": "Supabase's hosted MCP server. Inspect tables, run SQL, read logs, manage branches, and work with Edge Functions through OAuth. Project scoping and read-only mode are available in the URL.",
+      "transport": "stdio",
+      "auth": "oauth",
+      "fields": [],
+      "docsUrl": "https://supabase.com/docs/guides/getting-started/mcp",
+      "tags": [
+        "supabase",
+        "postgres",
+        "database",
+        "auth",
+        "storage"
+      ],
+      "path": "mcp/supabase.json"
+    },
+    {
+      "id": "neon",
+      "name": "Neon",
+      "category": "Data",
+      "tagline": "Serverless Postgres, branches, and migrations.",
+      "description": "Neon's remote MCP server. Create and inspect projects, branches, and databases, run queries, and manage migrations with OAuth.",
+      "transport": "stdio",
+      "auth": "oauth",
+      "fields": [],
+      "docsUrl": "https://neon.com/docs/ai/neon-mcp-server",
+      "tags": [
+        "neon",
+        "postgres",
+        "database",
+        "branches",
+        "migrations"
+      ],
+      "path": "mcp/neon.json"
+    },
+    {
+      "id": "mongodb",
+      "name": "MongoDB",
+      "category": "Data",
+      "tagline": "Query and inspect MongoDB collections.",
+      "description": "MongoDB's official MCP server. Inspect databases and collections, run queries, and explore schemas. This entry starts in read-only mode; remove the flag if you need writes.",
+      "transport": "stdio",
+      "auth": "token",
+      "fields": [
+        {
+          "key": "MDB_MCP_CONNECTION_STRING",
+          "label": "MongoDB connection string",
+          "placeholder": "mongodb+srv://…",
+          "secret": true
+        }
+      ],
+      "docsUrl": "https://github.com/mongodb-js/mongodb-mcp-server",
+      "tags": [
+        "mongodb",
+        "database",
+        "query",
+        "nosql",
+        "data"
+      ],
+      "path": "mcp/mongodb.json"
+    },
+    {
+      "id": "postgres",
+      "name": "PostgreSQL",
+      "category": "Data",
+      "tagline": "Read a Postgres database with SQL.",
+      "description": "The community PostgreSQL MCP server. Connect with a read-only role and inspect schemas, tables, and query results. Use a dedicated database user, not your admin account.",
+      "transport": "stdio",
+      "auth": "token",
+      "fields": [
+        {
+          "key": "DATABASE_URL",
+          "label": "PostgreSQL connection URL",
+          "placeholder": "postgresql://readonly:…@host:5432/db",
+          "secret": true
+        }
+      ],
+      "docsUrl": "https://github.com/modelcontextprotocol/servers/tree/main/src/postgres",
+      "tags": [
+        "postgres",
+        "sql",
+        "database",
+        "data"
+      ],
+      "path": "mcp/postgres.json"
+    },
+    {
+      "id": "filesystem",
+      "name": "Filesystem",
+      "category": "Utilities",
+      "tagline": "Read and write files in one folder.",
+      "description": "The official filesystem MCP server. Give an agent access to one directory, not the whole machine. Start with a narrow path and a read-only workflow.",
+      "transport": "stdio",
+      "auth": "none",
+      "fields": [
+        {
+          "key": "WORKSPACE_PATH",
+          "label": "Folder to expose",
+          "placeholder": ".",
+          "default": ".",
+          "secret": false,
+          "help": "Absolute path or a path relative to the Koda server. Keep it narrow."
+        }
+      ],
+      "docsUrl": "https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem",
+      "tags": [
+        "files",
+        "local",
+        "read",
+        "write",
+        "utilities"
+      ],
+      "path": "mcp/filesystem.json"
+    },
+    {
+      "id": "playwright",
+      "name": "Playwright",
+      "category": "Engineering",
+      "featured": true,
+      "tagline": "Drive a real browser and inspect the page.",
+      "description": "Microsoft's Playwright MCP server. Navigate, click, type, and read the accessibility tree in a real browser. Useful for QA, UI checks, and web research.",
+      "transport": "stdio",
+      "auth": "none",
+      "fields": [],
+      "docsUrl": "https://github.com/microsoft/playwright-mcp",
+      "tags": [
+        "playwright",
+        "browser",
+        "testing",
+        "automation",
+        "qa"
+      ],
+      "path": "mcp/playwright.json"
+    },
+    {
+      "id": "puppeteer",
+      "name": "Puppeteer",
+      "category": "Engineering",
+      "tagline": "Headless browser automation and screenshots.",
+      "description": "The community Puppeteer MCP server. Open pages, click, type, take screenshots, and run JavaScript in a headless Chrome session.",
+      "transport": "stdio",
+      "auth": "none",
+      "fields": [],
+      "docsUrl": "https://github.com/modelcontextprotocol/servers/tree/main/src/puppeteer",
+      "tags": [
+        "puppeteer",
+        "browser",
+        "automation",
+        "screenshots"
+      ],
+      "path": "mcp/puppeteer.json"
+    },
+    {
+      "id": "browserbase",
+      "name": "Browserbase",
+      "category": "Web",
+      "tagline": "Cloud browsers for agents.",
+      "description": "Browserbase's MCP server. Run a managed cloud browser with Stagehand, navigate sites, and extract structured data without maintaining a local Chrome.",
+      "transport": "stdio",
+      "auth": "token",
+      "fields": [
+        {
+          "key": "BROWSERBASE_API_KEY",
+          "label": "Browserbase API key",
+          "placeholder": "bb_…",
+          "secret": true
+        },
+        {
+          "key": "BROWSERBASE_PROJECT_ID",
+          "label": "Browserbase project ID",
+          "placeholder": "project id",
+          "secret": false
+        }
+      ],
+      "docsUrl": "https://docs.browserbase.com/integrations/mcp",
+      "tags": [
+        "browserbase",
+        "browser",
+        "cloud",
+        "automation",
+        "web"
+      ],
+      "path": "mcp/browserbase.json"
+    },
+    {
+      "id": "memory",
+      "name": "Memory",
+      "category": "AI",
+      "tagline": "A small knowledge graph the agent keeps.",
+      "description": "The official memory MCP server. Store entities, relations, and observations in a local knowledge graph so an agent can keep durable context across tasks.",
+      "transport": "stdio",
+      "auth": "none",
+      "fields": [],
+      "docsUrl": "https://github.com/modelcontextprotocol/servers/tree/main/src/memory",
+      "tags": [
+        "memory",
+        "knowledge-graph",
+        "context",
+        "ai"
+      ],
+      "path": "mcp/memory.json"
+    },
+    {
+      "id": "sequential-thinking",
+      "name": "Sequential Thinking",
+      "category": "AI",
+      "tagline": "Step through a hard problem in order.",
+      "description": "The official sequential thinking MCP server. Gives the model a structured scratchpad for branching, revising, and verifying a chain of reasoning.",
+      "transport": "stdio",
+      "auth": "none",
+      "fields": [],
+      "docsUrl": "https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking",
+      "tags": [
+        "reasoning",
+        "planning",
+        "thinking",
+        "ai"
+      ],
+      "path": "mcp/sequential-thinking.json"
+    },
+    {
+      "id": "fetch",
+      "name": "Fetch",
+      "category": "Web",
+      "tagline": "Fetch a URL and turn it into clean text.",
+      "description": "The official fetch MCP server. Retrieve a web page and convert it to markdown for reading, summarizing, or extracting structured content.",
+      "transport": "stdio",
+      "auth": "none",
+      "fields": [],
+      "docsUrl": "https://github.com/modelcontextprotocol/servers/tree/main/src/fetch",
+      "tags": [
+        "fetch",
+        "web",
+        "markdown",
+        "research"
+      ],
+      "path": "mcp/fetch.json"
+    },
+    {
+      "id": "git",
+      "name": "Git",
+      "category": "Engineering",
+      "tagline": "Read history, diffs, and branches.",
+      "description": "The official Git MCP server. Inspect a local repository's history, branches, commits, and diffs without giving the agent shell access.",
+      "transport": "stdio",
+      "auth": "none",
+      "fields": [
+        {
+          "key": "REPO_PATH",
+          "label": "Repository path",
+          "placeholder": "/home/you/code/project",
+          "secret": false
+        }
+      ],
+      "docsUrl": "https://github.com/modelcontextprotocol/servers/tree/main/src/git",
+      "tags": [
+        "git",
+        "repository",
+        "history",
+        "diff",
+        "engineering"
+      ],
+      "path": "mcp/git.json"
+    },
+    {
+      "id": "brave-search",
+      "name": "Brave Search",
+      "category": "Search",
+      "tagline": "Independent web search for agents.",
+      "description": "The official Brave Search MCP server. Search the web and read local business results with a Brave Search API key.",
+      "transport": "stdio",
+      "auth": "token",
+      "fields": [
+        {
+          "key": "BRAVE_API_KEY",
+          "label": "Brave Search API key",
+          "placeholder": "BSA…",
+          "secret": true
+        }
+      ],
+      "docsUrl": "https://github.com/modelcontextprotocol/servers/tree/main/src/brave-search",
+      "tags": [
+        "search",
+        "web",
+        "brave",
+        "research"
+      ],
+      "path": "mcp/brave-search.json"
+    },
+    {
+      "id": "exa",
+      "name": "Exa",
+      "category": "Search",
+      "featured": true,
+      "tagline": "Semantic search built for AI agents.",
+      "description": "Exa's MCP server. Search the web semantically, fetch clean page content, and find sources that keyword search misses. Requires an Exa API key.",
+      "transport": "stdio",
+      "auth": "token",
+      "fields": [
+        {
+          "key": "EXA_API_KEY",
+          "label": "Exa API key",
+          "placeholder": "exa-…",
+          "secret": true
+        }
+      ],
+      "docsUrl": "https://docs.exa.ai/reference/exa-mcp",
+      "tags": [
+        "exa",
+        "search",
+        "semantic",
+        "web",
+        "research"
+      ],
+      "path": "mcp/exa.json"
+    },
+    {
+      "id": "firecrawl",
+      "name": "Firecrawl",
+      "category": "Web",
+      "tagline": "Scrape, crawl, and map a website.",
+      "description": "Firecrawl's MCP server. Scrape a page into markdown, crawl a site, map its URLs, and extract structured data with an API key.",
+      "transport": "stdio",
+      "auth": "token",
+      "fields": [
+        {
+          "key": "FIRECRAWL_API_KEY",
+          "label": "Firecrawl API key",
+          "placeholder": "fc-…",
+          "secret": true
+        }
+      ],
+      "docsUrl": "https://docs.firecrawl.dev/mcp-server",
+      "tags": [
+        "firecrawl",
+        "scrape",
+        "crawl",
+        "web",
+        "research"
+      ],
+      "path": "mcp/firecrawl.json"
+    },
+    {
+      "id": "google-maps",
+      "name": "Google Maps",
+      "category": "Location",
+      "tagline": "Places, directions, and local context.",
+      "description": "The community Google Maps MCP server. Search places, get details, compute directions, and add location context to a task.",
+      "transport": "stdio",
+      "auth": "token",
+      "fields": [
+        {
+          "key": "GOOGLE_MAPS_API_KEY",
+          "label": "Google Maps API key",
+          "placeholder": "AIza…",
+          "secret": true
+        }
+      ],
+      "docsUrl": "https://github.com/modelcontextprotocol/servers/tree/main/src/google-maps",
+      "tags": [
+        "maps",
+        "places",
+        "directions",
+        "location"
+      ],
+      "path": "mcp/google-maps.json"
+    },
+    {
+      "id": "airtable",
+      "name": "Airtable",
+      "category": "Data",
+      "tagline": "Read and write structured bases.",
+      "description": "The community Airtable MCP server. List bases and tables, read records, and create or update rows with a personal access token.",
+      "transport": "stdio",
+      "auth": "token",
+      "fields": [
+        {
+          "key": "AIRTABLE_API_KEY",
+          "label": "Airtable personal access token",
+          "placeholder": "pat…",
+          "secret": true
+        }
+      ],
+      "docsUrl": "https://github.com/domdomegg/airtable-mcp-server",
+      "tags": [
+        "airtable",
+        "database",
+        "records",
+        "spreadsheet",
+        "data"
+      ],
+      "path": "mcp/airtable.json"
+    },
+    {
+      "id": "trello",
+      "name": "Trello",
+      "category": "Productivity",
+      "tagline": "Boards, lists, cards, and checklists.",
+      "description": "The community Trello MCP server. Read boards and lists, create and move cards, and keep a lightweight workflow in sync.",
+      "transport": "stdio",
+      "auth": "token",
+      "fields": [
+        {
+          "key": "TRELLO_API_KEY",
+          "label": "Trello API key",
+          "placeholder": "API key",
+          "secret": true
+        },
+        {
+          "key": "TRELLO_TOKEN",
+          "label": "Trello token",
+          "placeholder": "token",
+          "secret": true
+        }
+      ],
+      "docsUrl": "https://github.com/delorenj/mcp-server-trello",
+      "tags": [
+        "trello",
+        "boards",
+        "cards",
+        "tasks",
+        "productivity"
+      ],
+      "path": "mcp/trello.json"
+    },
+    {
+      "id": "elevenlabs",
+      "name": "ElevenLabs",
+      "category": "AI",
+      "tagline": "Speech, voices, and audio generation.",
+      "description": "ElevenLabs' MCP server. Generate speech, list voices, and work with audio assets from an agent. Requires an ElevenLabs API key.",
+      "transport": "stdio",
+      "auth": "token",
+      "fields": [
+        {
+          "key": "ELEVENLABS_API_KEY",
+          "label": "ElevenLabs API key",
+          "placeholder": "sk_…",
+          "secret": true
+        }
+      ],
+      "docsUrl": "https://github.com/elevenlabs/elevenlabs-mcp",
+      "tags": [
+        "elevenlabs",
+        "speech",
+        "voice",
+        "audio",
+        "ai"
+      ],
+      "path": "mcp/elevenlabs.json"
+    }
+  ]
+}

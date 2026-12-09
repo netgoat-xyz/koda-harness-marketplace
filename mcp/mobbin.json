@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "mobbin",
+  "name": "Mobbin",
+  "category": "Design",
+  "featured": true,
+  "tagline": "Search real app screens, flows, and patterns.",
+  "description": "Mobbin's official MCP server for design research. Search a large library of iOS and web screens, flows, and sections, then read the saved references and comments.",
+  "transport": "stdio",
+  "auth": "oauth",
+  "command": "bunx",
+  "args": [
+    "mcp-remote",
+    "https://api.mobbin.com/mcp"
+  ],
+  "env": {},
+  "fields": [],
+  "docsUrl": "https://docs.mobbin.com/mcp/introduction",
+  "tags": [
+    "design",
+    "screens",
+    "flows",
+    "research",
+    "inspiration"
+  ],
+  "enabled": true,
+  "path": "mcp/mobbin.json"
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "airtable",
+  "name": "Airtable",
+  "category": "Data",
+  "tagline": "Read and write structured bases.",
+  "description": "The community Airtable MCP server. List bases and tables, read records, and create or update rows with a personal access token.",
+  "transport": "stdio",
+  "auth": "token",
+  "command": "bunx",
+  "args": [
+    "airtable-mcp-server"
+  ],
+  "env": {
+    "AIRTABLE_API_KEY": "{{AIRTABLE_API_KEY}}"
+  },
+  "fields": [
+    {
+      "key": "AIRTABLE_API_KEY",
+      "label": "Airtable personal access token",
+      "placeholder": "pat…",
+      "secret": true
+    }
+  ],
+  "docsUrl": "https://github.com/domdomegg/airtable-mcp-server",
+  "tags": [
+    "airtable",
+    "database",
+    "records",
+    "spreadsheet",
+    "data"
+  ],
+  "enabled": true,
+  "path": "mcp/airtable.json"
+}

@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "mongodb",
+  "name": "MongoDB",
+  "category": "Data",
+  "tagline": "Query and inspect MongoDB collections.",
+  "description": "MongoDB's official MCP server. Inspect databases and collections, run queries, and explore schemas. This entry starts in read-only mode; remove the flag if you need writes.",
+  "transport": "stdio",
+  "auth": "token",
+  "command": "bunx",
+  "args": [
+    "mongodb-mcp-server",
+    "--readOnly"
+  ],
+  "env": {
+    "MDB_MCP_CONNECTION_STRING": "{{MDB_MCP_CONNECTION_STRING}}"
+  },
+  "fields": [
+    {
+      "key": "MDB_MCP_CONNECTION_STRING",
+      "label": "MongoDB connection string",
+      "placeholder": "mongodb+srv://…",
+      "secret": true
+    }
+  ],
+  "docsUrl": "https://github.com/mongodb-js/mongodb-mcp-server",
+  "tags": [
+    "mongodb",
+    "database",
+    "query",
+    "nosql",
+    "data"
+  ],
+  "enabled": true,
+  "path": "mcp/mongodb.json"
+}

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "neon",
+  "name": "Neon",
+  "category": "Data",
+  "tagline": "Serverless Postgres, branches, and migrations.",
+  "description": "Neon's remote MCP server. Create and inspect projects, branches, and databases, run queries, and manage migrations with OAuth.",
+  "transport": "stdio",
+  "auth": "oauth",
+  "command": "bunx",
+  "args": [
+    "mcp-remote",
+    "https://mcp.neon.tech/mcp"
+  ],
+  "env": {},
+  "fields": [],
+  "docsUrl": "https://neon.com/docs/ai/neon-mcp-server",
+  "tags": [
+    "neon",
+    "postgres",
+    "database",
+    "branches",
+    "migrations"
+  ],
+  "enabled": true,
+  "path": "mcp/neon.json"
+}

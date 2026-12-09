@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "figma",
+  "name": "Figma",
+  "category": "Design",
+  "featured": true,
+  "tagline": "Read and write designs, FigJam, and Slides.",
+  "description": "Figma's official remote MCP server. Read components, variables, and layout details from designs; write to Figma Design, FigJam, and Slides when your plan and seat allow it.",
+  "transport": "stdio",
+  "auth": "oauth",
+  "command": "bunx",
+  "args": [
+    "mcp-remote",
+    "https://mcp.figma.com/mcp"
+  ],
+  "env": {},
+  "fields": [],
+  "docsUrl": "https://help.figma.com/hc/en-us/articles/32132100833559",
+  "tags": [
+    "figma",
+    "design",
+    "components",
+    "figjam",
+    "slides"
+  ],
+  "enabled": true,
+  "path": "mcp/figma.json"
+}

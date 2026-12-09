@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "microsoft-365",
+  "name": "Microsoft 365",
+  "category": "Productivity",
+  "featured": true,
+  "tagline": "Outlook, Teams, OneDrive, and the Graph.",
+  "description": "Connect Microsoft 365 and Office through the Microsoft Graph. The server opens a browser login on first use; a pre-registered app is included, or bring your own Azure app registration.",
+  "transport": "stdio",
+  "auth": "oauth",
+  "command": "bunx",
+  "args": [
+    "@softeria/ms-365-mcp-server"
+  ],
+  "env": {},
+  "fields": [],
+  "docsUrl": "https://github.com/Softeria/ms-365-mcp-server",
+  "tags": [
+    "microsoft",
+    "outlook",
+    "teams",
+    "onedrive",
+    "graph"
+  ],
+  "enabled": true,
+  "path": "mcp/microsoft-365.json"
+}

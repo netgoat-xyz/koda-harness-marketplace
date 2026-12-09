@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "cloudflare",
+  "name": "Cloudflare",
+  "category": "Infrastructure",
+  "tagline": "Workers, DNS, R2, and account APIs.",
+  "description": "Cloudflare's API MCP server. Inspect and manage Workers, DNS, R2, zones, and account resources through the Cloudflare API.",
+  "transport": "stdio",
+  "auth": "oauth",
+  "command": "bunx",
+  "args": [
+    "mcp-remote",
+    "https://mcp.cloudflare.com/mcp"
+  ],
+  "env": {},
+  "fields": [],
+  "docsUrl": "https://github.com/cloudflare/mcp",
+  "tags": [
+    "cloudflare",
+    "workers",
+    "dns",
+    "r2",
+    "infrastructure"
+  ],
+  "enabled": true,
+  "path": "mcp/cloudflare.json"
+}

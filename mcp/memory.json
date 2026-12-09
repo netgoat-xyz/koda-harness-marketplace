@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "memory",
+  "name": "Memory",
+  "category": "AI",
+  "tagline": "A small knowledge graph the agent keeps.",
+  "description": "The official memory MCP server. Store entities, relations, and observations in a local knowledge graph so an agent can keep durable context across tasks.",
+  "transport": "stdio",
+  "auth": "none",
+  "command": "bunx",
+  "args": [
+    "@modelcontextprotocol/server-memory"
+  ],
+  "env": {},
+  "fields": [],
+  "docsUrl": "https://github.com/modelcontextprotocol/servers/tree/main/src/memory",
+  "tags": [
+    "memory",
+    "knowledge-graph",
+    "context",
+    "ai"
+  ],
+  "enabled": true,
+  "path": "mcp/memory.json"
+}

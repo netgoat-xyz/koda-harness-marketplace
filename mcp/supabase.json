@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "supabase",
+  "name": "Supabase",
+  "category": "Data",
+  "featured": true,
+  "tagline": "Postgres, auth, storage, and edge functions.",
+  "description": "Supabase's hosted MCP server. Inspect tables, run SQL, read logs, manage branches, and work with Edge Functions through OAuth. Project scoping and read-only mode are available in the URL.",
+  "transport": "stdio",
+  "auth": "oauth",
+  "command": "bunx",
+  "args": [
+    "mcp-remote",
+    "https://mcp.supabase.com/mcp"
+  ],
+  "env": {},
+  "fields": [],
+  "docsUrl": "https://supabase.com/docs/guides/getting-started/mcp",
+  "tags": [
+    "supabase",
+    "postgres",
+    "database",
+    "auth",
+    "storage"
+  ],
+  "enabled": true,
+  "path": "mcp/supabase.json"
+}

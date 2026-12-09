@@ -1,0 +1,95 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/netgoat-xyz/koda-harness-marketplace/schemas/agent.schema.json",
+  "title": "Koda marketplace agent",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "id",
+    "name",
+    "role",
+    "tagline",
+    "description",
+    "systemPrompt"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$"
+    },
+    "name": {
+      "type": "string",
+      "maxLength": 80
+    },
+    "role": {
+      "type": "string",
+      "maxLength": 80
+    },
+    "category": {
+      "type": "string"
+    },
+    "tagline": {
+      "type": "string",
+      "maxLength": 140
+    },
+    "description": {
+      "type": "string",
+      "maxLength": 2000
+    },
+    "color": {
+      "type": "string",
+      "pattern": "^#[0-9a-fA-F]{6}$"
+    },
+    "shape": {
+      "type": "string"
+    },
+    "featured": {
+      "type": "boolean"
+    },
+    "greeting": {
+      "type": "string",
+      "maxLength": 400
+    },
+    "systemPrompt": {
+      "type": "string",
+      "maxLength": 20000
+    },
+    "temperature": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 2
+    },
+    "effort": {
+      "enum": [
+        "off",
+        "low",
+        "medium",
+        "high",
+        "max"
+      ]
+    },
+    "toolsEnabled": {
+      "type": "boolean"
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 12
+    },
+    "recommendedMcps": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 12
+    },
+    "path": {
+      "type": "string"
+    }
+  }
+}

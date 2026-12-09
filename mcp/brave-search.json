@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "brave-search",
+  "name": "Brave Search",
+  "category": "Search",
+  "tagline": "Independent web search for agents.",
+  "description": "The official Brave Search MCP server. Search the web and read local business results with a Brave Search API key.",
+  "transport": "stdio",
+  "auth": "token",
+  "command": "bunx",
+  "args": [
+    "@modelcontextprotocol/server-brave-search"
+  ],
+  "env": {
+    "BRAVE_API_KEY": "{{BRAVE_API_KEY}}"
+  },
+  "fields": [
+    {
+      "key": "BRAVE_API_KEY",
+      "label": "Brave Search API key",
+      "placeholder": "BSA…",
+      "secret": true
+    }
+  ],
+  "docsUrl": "https://github.com/modelcontextprotocol/servers/tree/main/src/brave-search",
+  "tags": [
+    "search",
+    "web",
+    "brave",
+    "research"
+  ],
+  "enabled": true,
+  "path": "mcp/brave-search.json"
+}

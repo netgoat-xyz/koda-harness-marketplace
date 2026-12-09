@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "agentmail",
+  "name": "AgentMail",
+  "category": "Communication",
+  "tagline": "Give an agent its own email inbox.",
+  "description": "AgentMail's hosted MCP server. Create inboxes, send and receive email, and manage threads on behalf of an agent.",
+  "transport": "stdio",
+  "auth": "oauth",
+  "command": "bunx",
+  "args": [
+    "mcp-remote",
+    "https://mcp.agentmail.to/mcp"
+  ],
+  "env": {},
+  "fields": [],
+  "docsUrl": "https://docs.agentmail.to/integrations/mcp",
+  "tags": [
+    "email",
+    "inbox",
+    "agentmail",
+    "communication"
+  ],
+  "enabled": true,
+  "path": "mcp/agentmail.json"
+}

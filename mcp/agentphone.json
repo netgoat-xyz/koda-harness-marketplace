@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "agentphone",
+  "name": "AgentPhone",
+  "category": "Communication",
+  "tagline": "Phone numbers, SMS, and voice for agents.",
+  "description": "AgentPhone gives an agent real phone numbers, SMS, MMS, and voice calls. This entry uses the hosted streamable HTTP endpoint with a bearer API key.",
+  "transport": "http",
+  "auth": "token",
+  "url": "https://mcp.agentphone.ai/mcp",
+  "headers": {
+    "Authorization": "Bearer {{AGENTPHONE_API_KEY}}"
+  },
+  "env": {},
+  "fields": [
+    {
+      "key": "AGENTPHONE_API_KEY",
+      "label": "AgentPhone API key",
+      "placeholder": "ap_…",
+      "secret": true,
+      "help": "Create an API key in AgentPhone Settings."
+    }
+  ],
+  "docsUrl": "https://github.com/AgentPhone-AI/agentphone-mcp",
+  "tags": [
+    "phone",
+    "sms",
+    "voice",
+    "agentphone",
+    "communication"
+  ],
+  "enabled": true,
+  "path": "mcp/agentphone.json"
+}

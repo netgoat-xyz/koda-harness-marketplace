@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "git",
+  "name": "Git",
+  "category": "Engineering",
+  "tagline": "Read history, diffs, and branches.",
+  "description": "The official Git MCP server. Inspect a local repository's history, branches, commits, and diffs without giving the agent shell access.",
+  "transport": "stdio",
+  "auth": "none",
+  "command": "uvx",
+  "args": [
+    "mcp-server-git",
+    "--repository",
+    "{{REPO_PATH}}"
+  ],
+  "env": {},
+  "fields": [
+    {
+      "key": "REPO_PATH",
+      "label": "Repository path",
+      "placeholder": "/home/you/code/project",
+      "secret": false
+    }
+  ],
+  "docsUrl": "https://github.com/modelcontextprotocol/servers/tree/main/src/git",
+  "tags": [
+    "git",
+    "repository",
+    "history",
+    "diff",
+    "engineering"
+  ],
+  "enabled": true,
+  "path": "mcp/git.json"
+}

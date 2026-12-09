@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "hugging-face",
+  "name": "Hugging Face",
+  "category": "AI",
+  "featured": true,
+  "tagline": "Models, datasets, Spaces, and Hub search.",
+  "description": "Hugging Face's hosted MCP server. Search models and datasets, inspect Hub metadata, and work with Spaces and inference providers from an agent.",
+  "transport": "stdio",
+  "auth": "oauth",
+  "command": "bunx",
+  "args": [
+    "mcp-remote",
+    "https://huggingface.co/mcp"
+  ],
+  "env": {},
+  "fields": [],
+  "docsUrl": "https://huggingface.co/docs/hub/mcp",
+  "tags": [
+    "huggingface",
+    "models",
+    "datasets",
+    "spaces",
+    "ai"
+  ],
+  "enabled": true,
+  "path": "mcp/hugging-face.json"
+}

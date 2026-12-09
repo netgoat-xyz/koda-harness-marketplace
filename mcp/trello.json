@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "trello",
+  "name": "Trello",
+  "category": "Productivity",
+  "tagline": "Boards, lists, cards, and checklists.",
+  "description": "The community Trello MCP server. Read boards and lists, create and move cards, and keep a lightweight workflow in sync.",
+  "transport": "stdio",
+  "auth": "token",
+  "command": "bunx",
+  "args": [
+    "@delorenj/mcp-server-trello"
+  ],
+  "env": {
+    "TRELLO_API_KEY": "{{TRELLO_API_KEY}}",
+    "TRELLO_TOKEN": "{{TRELLO_TOKEN}}"
+  },
+  "fields": [
+    {
+      "key": "TRELLO_API_KEY",
+      "label": "Trello API key",
+      "placeholder": "API key",
+      "secret": true
+    },
+    {
+      "key": "TRELLO_TOKEN",
+      "label": "Trello token",
+      "placeholder": "token",
+      "secret": true
+    }
+  ],
+  "docsUrl": "https://github.com/delorenj/mcp-server-trello",
+  "tags": [
+    "trello",
+    "boards",
+    "cards",
+    "tasks",
+    "productivity"
+  ],
+  "enabled": true,
+  "path": "mcp/trello.json"
+}
